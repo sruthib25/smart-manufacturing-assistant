@@ -1,0 +1,19 @@
+# Python
+venv/
+venv old/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large installer
+OllamaSetup.exe
